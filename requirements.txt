@@ -1,0 +1,11 @@
+pandas<3
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+xgboost
+joblib
+kagglehub
+notebook
+shap
