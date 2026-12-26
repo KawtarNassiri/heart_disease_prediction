@@ -1,8 +1,8 @@
-# ❤️ Prédiction des maladies cardiaques
+#  Prédiction des maladies cardiaques
 
 Classification binaire : prédire la présence d’une maladie cardiaque à partir de données cliniques (UCI Heart Disease).
 
-> ⚠️ Projet d’apprentissage, à ne pas utiliser pour un diagnostic médical.
+>  Projet d’apprentissage, à ne pas utiliser pour un diagnostic médical.
 
 ## Données
 920 patients de quatre centres (Cleveland, Hungary, Switzerland, VA Long Beach). Source : [Kaggle](https://www.kaggle.com/datasets/redwankarimsony/heart-disease-data).
